@@ -1,1 +1,6 @@
-/* Add CSS Styling */
+.odd{
+    background-color: #ffc0cb;
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+    /*background-color: rgb(222, 124, 124);*/
+    /*background-color: hsl(0,100,70);*/
+}
