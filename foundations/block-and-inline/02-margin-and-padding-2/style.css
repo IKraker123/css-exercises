@@ -1,20 +1,36 @@
 body {
   background: gray;
   font-family: sans-serif;
+  
 }
 
 .card {
-  width: 400px;
+  width: 550px;
   background: white;
   margin: 16px auto;
+  padding: 10px;
 }
 
 .title,
 .content,
 .button-container {
+  font-size: 16px;
   background: dodgerblue;
+  padding: 15px;
+}
+
+.button-container{
+  text-align: center;
+  margin-top: 10px; 
+}
+
+#gumb{
+  display: block;
+  margin: 0 auto;
+  padding: 10px 20px;
 }
 
 button {
   background: white;
+  /* display: block; */
 }
